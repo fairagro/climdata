@@ -1,5 +1,5 @@
 
-name: Sync FAIRagro UC6 from upstream
+name: Sync FAIRagro UC6 from Developer's upstream
 
 on:
   schedule:
